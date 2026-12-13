@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+  <title id="title">Plant-based recipe illustration</title>
+  <desc id="desc">A bowl of colorful vegetables beside an open recipe book.</desc>
+  <ellipse cx="183" cy="243" rx="144" ry="17" fill="#a8b09a" opacity=".24"/>
+  <path d="M60 156c32-26 68-28 105-9 32-21 71-19 112 7v69c-39-20-77-19-112 5-34-23-70-25-105-5z" fill="#f8f5e9" stroke="#617659" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M165 148v77M71 164c30-17 59-17 87 0M71 183c30-17 59-17 87 0M71 203c30-17 59-17 87 0M181 165c28-17 58-17 86-1M181 185c28-17 58-17 86-1M181 205c28-17 58-17 86-1" fill="none" stroke="#c4c7ad" stroke-width="2" stroke-linecap="round"/>
+  <path d="M105 77c15-18 42-24 60-13 16-19 47-20 62-4 20-7 42 7 44 28 19 14 18 43-4 55H88c-22-13-14-50 8-58 1-3 4-6 9-8z" fill="#f4c66e" stroke="#d79b4e" stroke-width="3"/>
+  <path d="M124 91c21-22 57-21 79-2 19-14 43-8 53 11-5 18-23 30-51 32h-70c-16-8-21-24-11-41z" fill="#66825e"/>
+  <path d="M154 85c9-17 27-21 40-9 9 11 6 26-7 36-17-2-29-12-33-27z" fill="#c85f42"/>
+  <circle cx="211" cy="91" r="11" fill="#ddb552"/>
+  <circle cx="129" cy="111" r="8" fill="#dd9b49"/>
+  <path d="M126 94c3-17 13-27 26-30-3 16-12 27-26 30zM232 101c5-15 17-22 32-20-4 14-15 21-32 20z" fill="#8eaa70"/>
+  <path d="M258 61c-11-14-8-29 3-36 13 11 15 24 5 39M278 73c0-18 11-29 26-29 3 16-5 28-22 36M91 75c-4-17 3-29 17-33 8 15 5 28-8 39" fill="#78936c"/>
+  <path d="M290 175c13 13 17 28 14 46M300 180c7 3 14 9 18 17" fill="none" stroke="#b96f4c" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="83" cy="132" r="4" fill="#b96f4c"/>
+  <circle cx="271" cy="130" r="5" fill="#d6a14f"/>
+</svg>
